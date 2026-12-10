@@ -1,6 +1,7 @@
 export const DEITIES = [
   "Ganesha",
   "Shiva",
+  "Nataraja",
   "Parvati",
   "Vishnu",
   "Lakshmi",
@@ -13,6 +14,7 @@ export const DEITIES = [
   "Saraswati",
   "Kali",
   "Skanda",
+  "Subrahmanya",
   "Surya",
   "Chandra",
   "Guru",
