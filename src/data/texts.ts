@@ -27,6 +27,7 @@ export const TEXTS: ScriptureText[] = [
       "purnamadah",
       "asato-ma",
       "shanti-mantra",
+      "gayatri-closing-shanti",
     ],
   },
   {
@@ -42,6 +43,8 @@ export const TEXTS: ScriptureText[] = [
       "lakshmana-mantra",
       "aditya-hridayam-1",
       "hanuman-chalisa-doha",
+      "hanuman-mantra",
+      "sita-ram",
     ],
   },
   {
@@ -49,7 +52,7 @@ export const TEXTS: ScriptureText[] = [
     title: "Mahabharata",
     familyLabel: "Itihasa",
     summary: "Bhagavad Gita in Latin transliteration. Search the full Gita on GitaGPT.",
-    prayerIds: ["brahmaarpanam", "om-namo-bhagavate-vasudevaya"],
+    prayerIds: ["brahmaarpanam", "om-namo-bhagavate-vasudevaya", "om-tat-sat"],
     external: {
       label: "Search the Gita",
       href: "https://gitagpt.aprameyakannan.com",
@@ -66,6 +69,7 @@ export const TEXTS: ScriptureText[] = [
       "venkatesha-suprabhatam-1",
       "mukunda-mala-1",
       "madhurashtakam-1",
+      "krishna-ashtakam-1",
     ],
   },
 ];
