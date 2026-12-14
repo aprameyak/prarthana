@@ -526,7 +526,7 @@ export const CATALOG: Prayer[] = [
   p({
     id: "skanda-shashti-1",
     title: "Kandar Anubhuti: Opening Spirit",
-    deities: ["Skanda"],
+    deities: ["Skanda", "Subrahmanya"],
     occasions: ["protection", "anytime"],
     kind: "stotra",
     sanskrit: "ॐ शनमुखाय नमः",
@@ -626,7 +626,7 @@ export const CATALOG: Prayer[] = [
   p({
     id: "shiva-aarti-open",
     title: "Om Jai Shiv Omkara: Opening",
-    deities: ["Shiva"],
+    deities: ["Shiva", "Nataraja"],
     occasions: ["evening"],
     festivals: ["Maha Shivaratri"],
     kind: "aarti",
