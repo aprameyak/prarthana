@@ -530,6 +530,22 @@ const more: Draft[] = [
     meaning: "Salutations to Dattatreya, the Guru embodying Brahma, Vishnu, and Shiva.",
     tags: ["guru"],
   },
+  {
+    id: "ganesha-pranama",
+    title: "Gajananam Bhuta Ganadi Sevitam",
+    deities: ["Ganesha"],
+    occasions: ["new-beginnings", "morning"],
+    festivals: ["Ganesh Chaturthi"],
+    kind: "sloka",
+    sanskrit:
+      "गजाननं भूतगणादिसेवितं कपित्थजम्बूफलचारुभक्षणम् । उमासुतं शोकविनाशकारकं नमामि विघ्नेश्वरपादपङ्कजम् ॥",
+    transliteration:
+      "Gajānanaṃ bhūtagaṇādisevitaṃ kapitthajambūphalacārubhakṣaṇam\nUmāsutaṃ śokavināśakārakaṃ namāmi vighneśvarapādapaṅkajam",
+    meaning:
+      "Elephant-faced one, served by the hosts, who gladly takes kapittha and jambu fruit. Son of Uma, destroyer of sorrow, I bow to the lotus feet of the lord who removes obstacles.",
+    tags: ["opening"],
+    accuracy: "draft",
+  },
 ];
 
 export const CATALOG_MORE: Draft[] = more;
