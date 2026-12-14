@@ -425,7 +425,7 @@ const more: Draft[] = [
   {
     id: "skanda-mantra",
     title: "Om Saravanabhavaya Namah",
-    deities: ["Skanda"],
+    deities: ["Skanda", "Subrahmanya"],
     occasions: ["protection", "anytime"],
     festivals: [],
     kind: "mantra",
