@@ -36,6 +36,7 @@ export const OCCASIONS = [
   "protection",
   "prosperity",
   "new-beginnings",
+  "meditation",
   "anytime",
 ] as const;
 
@@ -129,6 +130,7 @@ export const OCCASION_LABELS: Record<Occasion, string> = {
   protection: "Protection and safety",
   prosperity: "Prosperity and abundance",
   "new-beginnings": "New beginnings",
+  meditation: "Meditation",
   anytime: "Anytime",
 };
 
