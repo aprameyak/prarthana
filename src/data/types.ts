@@ -119,15 +119,15 @@ export type Prayer = {
 };
 
 export const OCCASION_LABELS: Record<Occasion, string> = {
-  morning: "Morning",
-  evening: "Evening",
-  night: "Night",
+  morning: "Morning practice",
+  evening: "Evening practice",
+  night: "Night practice",
   meal: "Before meals",
-  study: "Study",
-  travel: "Travel",
-  healing: "Healing",
-  protection: "Protection",
-  prosperity: "Prosperity",
+  study: "Study and learning",
+  travel: "Travel and journeys",
+  healing: "Healing and recovery",
+  protection: "Protection and safety",
+  prosperity: "Prosperity and abundance",
   "new-beginnings": "New beginnings",
   anytime: "Anytime",
 };
