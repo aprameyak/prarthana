@@ -1,4 +1,4 @@
-import type { Festival } from "./types";
+import { FESTIVALS, type Festival } from "./types";
 import raw from "./hindu-festivals.json";
 
 export type FestivalDay = {
@@ -27,7 +27,37 @@ const PRAYER_FESTIVAL_BY_SLUG: Record<string, Festival | null> = {
   "govardhan-puja": "Diwali",
   "bhai-dooj": "Diwali",
   "chhath-puja": "Chhath Puja",
+  diwali: "Diwali",
+  pongal: "Pongal",
+  "hanuman-jayanti": "Hanuman Jayanti",
+  "guru-purnima": "Guru Purnima",
+  ugadi: "Ugadi",
+  "gudi-padwa": "Gudi Padwa",
+  onam: "Onam",
+  "kartik-purnima": "Kartik Purnima",
+  "vasanta-panchami": "Vasanta Panchami",
+  mahalaya: "Mahalaya",
+  ekadashi: "Ekadasashi",
+  ekadasashi: "Ekadasashi",
 };
+
+const PRAYER_FESTIVAL_BY_NAME: Record<string, Festival> = {
+  "Maha Shivratri": "Maha Shivaratri",
+  "Ram Navami": "Rama Navami",
+  Navratri: "Navaratri",
+  Dussehra: "Durga Puja",
+  "Karwa Chauth": "Karva Chauth",
+  Dhanteras: "Diwali",
+  "Choti Diwali": "Diwali",
+  "Govardhan Puja": "Diwali",
+  "Bhai Dooj": "Diwali",
+};
+
+function prayerFestivalFor(slug: string, name: string): Festival | null {
+  if (slug in PRAYER_FESTIVAL_BY_SLUG) return PRAYER_FESTIVAL_BY_SLUG[slug] ?? null;
+  if (name in PRAYER_FESTIVAL_BY_NAME) return PRAYER_FESTIVAL_BY_NAME[name];
+  return FESTIVALS.find((festival) => festival.toLowerCase() === name.toLowerCase()) ?? null;
+}
 
 export const FESTIVAL_CALENDAR_META = raw.meta;
 
@@ -37,7 +67,7 @@ export const FESTIVAL_DAYS: FestivalDay[] = raw.rows.map((row) => ({
   date: row.date,
   year: row.year,
   status: row.status,
-  prayerFestival: PRAYER_FESTIVAL_BY_SLUG[row.festival] ?? null,
+  prayerFestival: prayerFestivalFor(row.festival, row.name),
 }));
 
 function todayIso(): string {
