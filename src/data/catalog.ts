@@ -108,7 +108,7 @@ export const CATALOG: Prayer[] = [
     id: "om-namah-shivaya",
     title: "Om Namah Shivaya",
     deities: ["Shiva"],
-    occasions: ["anytime", "night", "healing"],
+    occasions: ["anytime", "night", "healing", "meditation"],
     festivals: ["Maha Shivaratri"],
     kind: "mantra",
     sanskrit: "ॐ नमः शिवाय",

@@ -33,7 +33,7 @@ const more: Draft[] = [
     id: "nirvana-shatakam-1",
     title: "Nirvana Shatakam: Verse 1",
     deities: ["Shiva", "General"],
-    occasions: ["anytime", "study"],
+    occasions: ["anytime", "study", "meditation"],
     festivals: [],
     kind: "stotra",
     sanskrit: "मनोबुद्ध्यहङ्कार चित्तानि नाहं ।",
