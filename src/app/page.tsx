@@ -7,6 +7,18 @@ export default function HomePage() {
 
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            name: "Prarthana",
+            url: "https://prarthana.aprameyakannan.com/",
+            description: "Read prayers in Latin script with English translations.",
+          }),
+        }}
+      />
       <section className="hero">
         <p className="hero-kicker">Sanatana Dharma</p>
         <h1>Prarthana</h1>
