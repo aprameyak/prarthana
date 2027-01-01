@@ -74,10 +74,6 @@ export const TEXTS: ScriptureText[] = [
   },
 ];
 
-export function getText(id: string): ScriptureText | undefined {
-  return TEXTS.find((t) => t.id === id);
-}
-
 export function prayersForText(text: ScriptureText): Prayer[] {
   return text.prayerIds
     .map((id) => getPrayer(id))
